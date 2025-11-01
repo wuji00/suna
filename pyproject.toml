@@ -1,0 +1,13 @@
+[project]
+name = "langgraph-agentpress"
+version = "0.1.0"
+dependencies = [
+    "langchain",
+    "langgraph",
+    "langchain_openai",
+    "tavily-python",
+    "pillow",
+    "langchain-classic",
+    "langchain-community",
+    "pytest",
+]

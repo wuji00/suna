@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain_openai
+tavily-python
+pillow
+langchain-classic
+langchain-community
+pytest
